@@ -1,0 +1,17 @@
+{
+  "name": "sls-nps-csat-feedback-loop",
+  "displayName": "Triển khai đo lường hài lòng khách hàng NPS/CSAT và cải tiến dịch vụ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-nps-csat-feedback-loop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triển khai đo lường hài lòng khách hàng NPS/CSAT và cải tiến dịch vụ - hệ thống đo lường trải nghiệm khách hàng toàn diện bằng các chỉ số CSAT | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-nps-csat-feedback-loop cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-nps-csat-feedback-loop"
+  ]
+}
